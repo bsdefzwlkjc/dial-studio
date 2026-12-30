@@ -1,0 +1,10 @@
+[package]
+name="d100n-rust-probe"
+version="0.1.0"
+edition="2024"
+[dependencies]
+ulanzi-d100h-protocol="=0.1.0"
+hidapi="2"
+windows={version="0.61.3",features=["Devices_Bluetooth_GenericAttributeProfile","Devices_Enumeration","Storage_Streams","Foundation_Collections"]}
+anyhow="1"
+clap={version="4",features=["derive"]}

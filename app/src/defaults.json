@@ -1,0 +1,236 @@
+{
+  "version": 1,
+  "activeProfileId": "general",
+  "settings": {
+    "autoSwitchEnabled": true,
+    "launchOnStartup": false,
+    "startMinimized": false,
+    "doubleClickMs": 280,
+    "longPressMs": 500,
+    "popWheelTimeoutMs": 6000,
+    "bleAddress": ""
+  },
+  "profiles": [
+    {
+      "id": "general",
+      "name": "通用工作",
+      "description": "音量、媒体与日常编辑",
+      "color": "#54DBC1",
+      "isDefault": true,
+      "appRules": [],
+      "knob": {
+        "ccw": {
+          "type": "Media",
+          "command": "VolumeDown"
+        },
+        "cw": {
+          "type": "Media",
+          "command": "VolumeUp"
+        },
+        "press": {
+          "type": "Media",
+          "command": "Mute"
+        },
+        "holdCcw": {
+          "type": "Media",
+          "command": "Previous"
+        },
+        "holdCw": {
+          "type": "Media",
+          "command": "Next"
+        }
+      },
+      "pop": {
+        "click": {
+          "type": "TogglePopWheel"
+        },
+        "doubleClick": {
+          "type": "None"
+        },
+        "longPress": {
+          "type": "Media",
+          "command": "PlayPause"
+        }
+      },
+      "popWheel": [
+        {
+          "label": "复制",
+          "action": {
+            "type": "Shortcut",
+            "label": "复制",
+            "keys": ["Ctrl", "C"]
+          }
+        },
+        {
+          "label": "粘贴",
+          "action": {
+            "type": "Shortcut",
+            "label": "粘贴",
+            "keys": ["Ctrl", "V"]
+          }
+        },
+        {
+          "label": "剪切",
+          "action": {
+            "type": "Shortcut",
+            "label": "剪切",
+            "keys": ["Ctrl", "X"]
+          }
+        },
+        {
+          "label": "撤销",
+          "action": {
+            "type": "Shortcut",
+            "label": "撤销",
+            "keys": ["Ctrl", "Z"]
+          }
+        },
+        {
+          "label": "重做",
+          "action": {
+            "type": "Shortcut",
+            "label": "重做",
+            "keys": ["Ctrl", "Y"]
+          }
+        },
+        {
+          "label": "截图",
+          "action": {
+            "type": "Shortcut",
+            "label": "截图",
+            "keys": ["Win", "Shift", "S"]
+          }
+        },
+        {
+          "label": "保存",
+          "action": {
+            "type": "Shortcut",
+            "label": "保存",
+            "keys": ["Ctrl", "S"]
+          }
+        },
+        {
+          "label": "任务视图",
+          "action": {
+            "type": "Shortcut",
+            "label": "任务视图",
+            "keys": ["Win", "Tab"]
+          }
+        }
+      ]
+    },
+    {
+      "id": "dev",
+      "name": "代码开发",
+      "description": "编辑器快捷键",
+      "color": "#A78BFA",
+      "isDefault": false,
+      "appRules": ["code.exe", "Cursor.exe"],
+      "knob": {
+        "ccw": {
+          "type": "Shortcut",
+          "label": "撤销",
+          "keys": ["Ctrl", "Z"]
+        },
+        "cw": {
+          "type": "Shortcut",
+          "label": "重做",
+          "keys": ["Ctrl", "Y"]
+        },
+        "press": {
+          "type": "Shortcut",
+          "label": "格式化",
+          "keys": ["Shift", "Alt", "F"]
+        },
+        "holdCcw": {
+          "type": "Shortcut",
+          "label": "上一标签",
+          "keys": ["Ctrl", "Shift", "Tab"]
+        },
+        "holdCw": {
+          "type": "Shortcut",
+          "label": "下一标签",
+          "keys": ["Ctrl", "Tab"]
+        }
+      },
+      "pop": {
+        "click": {
+          "type": "TogglePopWheel"
+        },
+        "doubleClick": {
+          "type": "None"
+        },
+        "longPress": {
+          "type": "Media",
+          "command": "PlayPause"
+        }
+      },
+      "popWheel": [
+        {
+          "label": "命令面板",
+          "action": {
+            "type": "Shortcut",
+            "label": "命令面板",
+            "keys": ["Ctrl", "Shift", "P"]
+          }
+        },
+        {
+          "label": "快速打开",
+          "action": {
+            "type": "Shortcut",
+            "label": "快速打开",
+            "keys": ["Ctrl", "P"]
+          }
+        },
+        {
+          "label": "查找",
+          "action": {
+            "type": "Shortcut",
+            "label": "查找",
+            "keys": ["Ctrl", "F"]
+          }
+        },
+        {
+          "label": "替换",
+          "action": {
+            "type": "Shortcut",
+            "label": "替换",
+            "keys": ["Ctrl", "H"]
+          }
+        },
+        {
+          "label": "注释",
+          "action": {
+            "type": "Shortcut",
+            "label": "注释",
+            "keys": ["Ctrl", "/"]
+          }
+        },
+        {
+          "label": "终端",
+          "action": {
+            "type": "Shortcut",
+            "label": "终端",
+            "keys": ["Ctrl", "Backquote"]
+          }
+        },
+        {
+          "label": "保存",
+          "action": {
+            "type": "Shortcut",
+            "label": "保存",
+            "keys": ["Ctrl", "S"]
+          }
+        },
+        {
+          "label": "侧边栏",
+          "action": {
+            "type": "Shortcut",
+            "label": "侧边栏",
+            "keys": ["Ctrl", "B"]
+          }
+        }
+      ]
+    }
+  ]
+}

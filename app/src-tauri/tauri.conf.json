@@ -1,0 +1,54 @@
+{
+  "productName": "Dial Studio",
+  "version": "0.1.1",
+  "identifier": "studio.dial.d100n",
+  "build": {
+    "beforeDevCommand": "pnpm dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "pnpm build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Dial Studio",
+        "width": 1080,
+        "height": 720,
+        "minWidth": 920,
+        "minHeight": 620,
+        "backgroundColor": "#0B0D12",
+        "visible": false
+      },
+      {
+        "label": "pop-wheel",
+        "url": "pop-wheel.html",
+        "width": 440,
+        "height": 440,
+        "transparent": true,
+        "decorations": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "visible": false,
+        "focus": false,
+        "resizable": false,
+        "shadow": false
+      }
+    ]
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["SimpChinese", "English"],
+        "displayLanguageSelector": true
+      }
+    },
+    "icon": [
+      "icons/icon.png",
+      "icons/icon.ico"
+    ]
+  }
+}

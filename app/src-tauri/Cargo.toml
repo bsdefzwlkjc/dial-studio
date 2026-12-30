@@ -1,0 +1,17 @@
+[package]
+name="dial-studio"
+version="0.1.1"
+edition="2024"
+[build-dependencies]
+tauri-build= { version = "2", features = [] }
+[dependencies]
+tauri= {version="2",features= ["tray-icon"] }
+serde= {version="1",features= ["derive"] }
+serde_json="1"
+anyhow="1"
+winreg="0.56"
+hidapi="2"
+ulanzi-d100h-protocol="=0.1.0"
+windows= {version="0.61.3",features= ["Devices_Bluetooth_GenericAttributeProfile", "Devices_Enumeration", "Storage_Streams", "Foundation_Collections", "Win32_UI_WindowsAndMessaging", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_Graphics_Gdi", "Win32_Security", "Win32_System_Threading", "Win32_System_Diagnostics_ToolHelp"] }
+[features]
+custom-protocol= ["tauri/custom-protocol"]
